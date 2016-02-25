@@ -1,1 +1,1 @@
-Welcome to the awesome-npm-based-frontend-workflow wiki!
+Welcome to the npm-based-frontend-workflow wiki!
